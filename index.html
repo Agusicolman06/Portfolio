@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agustin Colman | Ciberseguridad & Desarrollo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- HEADER / NAVEGACIÓN -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">Agustin Colman</div>
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                    <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li><a href="#redes" class="nav-link">Redes</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <div class="profile-border">
+                        <div class="profile-placeholder">
+                            <img src="img/Foto.jpg" alt="Foto de Agustin Colman" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <h1 class="hero-title">Agustin Colman</h1>
+                <p class="hero-subtitle">Técnico en programación | Cybersecurity Junior | Estudiante de ciberseguridad</p>
+                <div class="divider"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="experiencia">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-briefcase"></i>
+                Experiencia
+            </h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">May. 2025 - Oct. 2025</div>
+                    <div class="timeline-content">
+                        <h3>Practicante en Base de Datos • Universidad</h3>
+                        <p>Prácticas profesionales en entorno académico, enfocadas en el manejo y administración de bases de datos.</p>
+                        <ul>
+                            <li>Asistencia en la implementación y mantenimiento de bases de datos relacionales.</li>
+                            <li>Análisis y resolución de problemas en consultas SQL.</li>
+                            <li>Creación y mantenimiento de reportes de análisis de datos.</li>
+                            <li>Documentación de procesos y procedimientos relacionados con bases de datos.</li>
+                            <li>Realizacion de sitio web centrado en la gestión de bases de datos.</li>
+                            <li>Contrato con la universidad sobre la protección de datos.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>SQL</span>
+                            <span>Base de Datos Relacionales</span>
+                            <span>Despliegues</span>
+                            <span>Manejo de datos</span>
+                            <span>Documentación</span>
+                            <span>Trabajo en equipo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-star"></i>
+                Proyectos
+            </h2>
+
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card">
+                    <div class="project-preview">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="browser-url">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                        <div class="project-screenshot">
+                            <img src="img/imagenauka.jpg" alt="AukaTech screenshot" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AukaTech</h3>
+                        <p>Sistema de gestión de soporte técnico. Su función principal es gestionar solicitudes de soporte técnico dentro de empresas.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-html5" title="HTML5"></i>
+                            <i class="fab fa-css3-alt" title="CSS3"></i>
+                            <i class="fab fa-js" title="JavaScript"></i>
+                            <i class="fab fa-node-js" title="Node.js"></i>
+                            <i class="fas fa-file-code" title="EJS"></i>
+                            <i class="fas fa-database" title="MySQL"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/cristobalmaier/auka-Tech" target="_blank" rel="noopener noreferrer" class="btn-code">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="project-card">
+                    <div class="project-preview">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="browser-url">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                        <div class="project-screenshot">
+                           <img src="img/contrase.jpg" alt="Generador de contraseñas screenshot" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Generador de contraseñas</h3>
+                        <p>Generar contraseñas personalizadas, seleccionando la longitud, mayúsculas, números y símbolos.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-html5" title="HTML5"></i>
+                            <i class="fab fa-css3-alt" title="CSS3"></i>
+                            <i class="fab fa-js" title="JavaScript"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Agusicolman06/Generador-de-Contrase-as" target="_blank" rel="noopener noreferrer" class="btn-code">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://gestordecontrasenas.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                <i class="fas fa-external-link-alt"></i> Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="project-card">
+                    <div class="project-preview">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="browser-url">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                        <div class="project-screenshot">
+                            <img src="img/flynet.jpg" alt="Agencia de Viajes screenshot" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Agencia de Viajes</h3>
+                        <p>Este programa permite gestionar reservas de viajes, incluyendo vuelos y paquetes turísticos.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-php" title="PHP"></i>
+                            <i class="fab fa-css3-alt" title="CSS3"></i>
+                            <i class="fab fa-js" title="JavaScript"></i>
+                            <i class="fas fa-database" title="MySQL"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Agusicolman06/Proyecto-INET" target="_blank" rel="noopener noreferrer" class="btn-code">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REDES -->
+    <section id="redes" class="redes">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-at"></i>
+                Redes
+            </h2>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/agustin-colman-1753183b3/" target="_blank" class="social-card">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/Agusicolman06" target="_blank" class="social-card">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-envelope"></i>
+                Contacto
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="info-label">Email</span>
+                            <a href="mailto:agustinicolmann@gmail.com">agustinicolmann@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="info-label">Teléfono</span>
+                            <a href="tel:+1121598892">+11 2159-8892</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <span class="info-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/agustin-colman-1753183b3/" target="_blank">Agustin Colman</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <span class="info-label">GitHub</span>
+                            <a href="https://github.com/Agusicolman06" target="_blank">@Agusicolman06</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Agustin Colman.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
